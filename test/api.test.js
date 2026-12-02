@@ -60,4 +60,6 @@ describe('Resource Management API', () => {
     it('DELETE /delete-resource/:id should delete resource', async () => {
         // Send a DELETE request to remove the resource by ID
         const res = await request(app).delete(`/delete-resource/${resourceId}`);
+        expect(res.status).toBe(200);
+    });
 });
